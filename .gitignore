@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+coverage-artifacts/
+test-results.json
+trivy-report.json
+sonar-analysis/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
