@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MÉMOIRE 2046 — un musée accessible des réussites humaines, des archives vérifiées de 2006 à 2026 et trois fictions pour choisir demain." />
+    <meta name="theme-color" content="#101b18" />
+    <meta name="color-scheme" content="dark light" />
+    <title>MÉMOIRE 2046 — Le musée des réussites humaines</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preload" href="./fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="MÉMOIRE 2046, retour à l’accueil">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span>MÉMOIRE<span class="brand__year">/2046</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#collection">Collection</a>
+        <a href="#atelier">Atelier des futurs</a>
+        <a href="#methode">La fabrique</a>
+      </nav>
+      <div class="header-actions">
+        <span class="open-status"><span aria-hidden="true"></span> Entrée libre</span>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Passer au thème clair" aria-pressed="false">☼</button>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="kicker"><span>Exposition permanente</span><span>2006—2046</span></p>
+          <h1 id="hero-title">Nous avons<br /><em>fait ça.</em></h1>
+          <p class="hero__lead">Un musée des réussites humaines. Neuf archives qui ont changé notre regard. Trois futurs qui nous demandent de choisir.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#collection">Entrer dans le musée <span aria-hidden="true">↘</span></a>
+            <button class="button button--ghost" id="start-tour" type="button">Visite guidée <span aria-hidden="true">▶</span></button>
+          </div>
+          <p class="hero__note"><span class="note-symbol" aria-hidden="true">✳</span> Ici, la fiction ne se déguise jamais en fait.</p>
+        </div>
+        <div class="hero__art" aria-label="Frise artistique de 2006 à 2046">
+          <div class="orbit orbit--outer" aria-hidden="true"></div>
+          <div class="orbit orbit--inner" aria-hidden="true"></div>
+          <span class="orbit-year orbit-year--2006">2006</span>
+          <span class="orbit-year orbit-year--2026">2026</span>
+          <span class="orbit-year orbit-year--2046">2046</span>
+          <div class="time-object">
+            <span class="time-object__label">Prochaine salle</span>
+            <strong>Demain</strong>
+            <span class="time-object__status">Œuvre en cours<br />de vous</span>
+          </div>
+          <span class="hero__art-caption">40 années<br />à réexaminer</span>
+        </div>
+        <div class="hero__index" aria-label="Chiffres de la collection">
+          <div><strong>12</strong><span>cartels à explorer</span></div>
+          <div><strong>09</strong><span>archives sourcées</span></div>
+          <div><strong>03</strong><span>fictions assumées</span></div>
+          <div><strong>∞</strong><span>futures possibles</span></div>
+        </div>
+      </section>
+
+      <section class="editorial section-shell" aria-labelledby="editorial-title">
+        <p class="section-number">00 / MANIFESTE</p>
+        <div class="editorial__body">
+          <h2 id="editorial-title">Le progrès n’est pas une ligne droite.<br /><em>C’est une collection de choix.</em></h2>
+          <div class="editorial__columns">
+            <p>Nous exposons des inventions, mais surtout des aventures humaines : des équipes qui coopèrent, des intuitions qui deviennent méthode, des outils qui déplacent ce que nous croyons possible.</p>
+            <p>La dernière salle appartient aux vingt prochaines années. Elle ne prédit rien. Elle propose trois fictions pour discuter du monde que nous voulons fabriquer — et de celui que nous refusons.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tour" id="visite" aria-labelledby="tour-title" hidden>
+        <div class="tour__topline">
+          <p class="section-number">VISITE GUIDÉE / <span id="tour-position">1 / 12</span></p>
+          <button class="icon-button" id="close-tour" type="button" aria-label="Fermer la visite guidée">×</button>
+        </div>
+        <div class="tour__content">
+          <div>
+            <p class="tour__year" id="tour-year">2007</p>
+            <p class="tour__era" id="tour-era">Archive vérifiée</p>
+          </div>
+          <div class="tour__text">
+            <h2 id="tour-title">Le monde dans la poche</h2>
+            <p id="tour-summary"></p>
+            <button class="text-button" id="tour-open" type="button">Lire le cartel complet <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div class="tour__controls">
+          <button class="button button--ghost" id="tour-prev" type="button">← Précédent</button>
+          <progress id="tour-progress" max="100" value="8" aria-label="Progression de la visite"></progress>
+          <button class="button button--primary" id="tour-next" type="button">Suivant →</button>
+        </div>
+        <p class="sr-only" id="tour-announcement" aria-live="polite"></p>
+      </section>
+
+      <section class="collection section-shell" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">01 / COLLECTION</p>
+            <h2 id="collection-title">Les traces du possible</h2>
+          </div>
+          <p>Filtrez les salles, cherchez une idée,<br />ouvrez chaque cartel pour remonter à sa source.</p>
+        </div>
+        <form class="filters" id="filters" role="search" aria-label="Filtrer la collection">
+          <div class="search-field">
+            <label for="search-input">Rechercher dans le musée</label>
+            <div class="search-field__input"><span aria-hidden="true">⌕</span><input id="search-input" name="recherche" type="search" placeholder="Une invention, une année, une idée…" autocomplete="off" /></div>
+          </div>
+          <div class="select-field">
+            <label for="room-filter">Salle</label>
+            <select id="room-filter" name="salle">
+              <option value="toutes">Toutes les salles</option>
+              <option value="relier">Relier</option>
+              <option value="comprendre">Comprendre</option>
+              <option value="soigner">Soigner</option>
+              <option value="preserver">Préserver</option>
+              <option value="explorer">Explorer</option>
+            </select>
+          </div>
+          <div class="select-field">
+            <label for="era-filter">Temporalité</label>
+            <select id="era-filter" name="epoque">
+              <option value="toutes">Toutes les époques</option>
+              <option value="documente">Archives vérifiées</option>
+              <option value="projection">Fictions spéculatives</option>
+            </select>
+          </div>
+          <button class="reset-button" id="reset-filters" type="button">Réinitialiser <span aria-hidden="true">↺</span></button>
+        </form>
+        <div class="collection__status"><p id="result-count" role="status">12 œuvres exposées</p><span>2006 ————— 2026 · · · 2046</span></div>
+        <div class="exhibit-grid" id="exhibit-grid"></div>
+      </section>
+
+      <section class="atelier section-shell" id="atelier" aria-labelledby="atelier-title">
+        <div class="atelier__intro">
+          <p class="section-number">02 / ATELIER DES FUTURS</p>
+          <h2 id="atelier-title">À vous de signer<br /><em>le prochain cartel.</em></h2>
+          <p>Choisissez une valeur et un geste. Le musée compose votre engagement pour 2046 — sans compte, sans suivi, sans quitter votre navigateur.</p>
+          <div class="atelier__stamp" aria-hidden="true">LE FUTUR<br />SE FABRIQUE<br />ENSEMBLE</div>
+        </div>
+        <div class="atelier__workspace">
+          <form id="manifesto-form" class="manifesto-form">
+            <fieldset>
+              <legend><span>01</span> Quelle valeur gardez-vous ?</legend>
+              <label class="choice-card"><input type="radio" name="choix" value="soin" checked /><span><strong>Le soin</strong><small>Les personnes avant les systèmes</small></span></label>
+              <label class="choice-card"><input type="radio" name="choix" value="lien" /><span><strong>Le lien</strong><small>La coopération avant l’enfermement</small></span></label>
+              <label class="choice-card"><input type="radio" name="choix" value="savoir" /><span><strong>Le savoir</strong><small>Le partage avec l’exigence de preuve</small></span></label>
+            </fieldset>
+            <fieldset>
+              <legend><span>02</span> Quel geste commencez-vous ?</legend>
+              <label class="choice-card"><input type="radio" name="geste" value="ecouter" checked /><span><strong>Écouter</strong><small>Celles et ceux que le progrès oublie</small></span></label>
+              <label class="choice-card"><input type="radio" name="geste" value="reparer" /><span><strong>Réparer</strong><small>Avant de remplacer ce qui existe</small></span></label>
+              <label class="choice-card"><input type="radio" name="geste" value="transmettre" /><span><strong>Transmettre</strong><small>Davantage de possibilités aux suivants</small></span></label>
+            </fieldset>
+            <div class="name-field"><label for="visitor-name"><span>03</span> Signez <small>(facultatif)</small></label><input id="visitor-name" name="nom" type="text" maxlength="40" placeholder="Votre prénom ou celui de votre équipe" /></div>
+            <button class="button button--primary button--wide" type="submit">Composer mon cartel <span aria-hidden="true">✳</span></button>
+          </form>
+          <div class="manifesto" id="manifesto-output" aria-live="polite">
+            <span class="manifesto__kicker">Votre cartel pour demain</span>
+            <blockquote class="manifesto__text">En 2046, je choisis de prendre soin des personnes avant d’optimiser les systèmes. Aujourd’hui, je m’engage à écouter celles et ceux que le progrès oublie.</blockquote>
+          </div>
+          <div class="share-row" id="share-row" hidden>
+            <a class="text-button" id="share-link" href="#atelier">Lien de partage <span aria-hidden="true">↗</span></a>
+            <button class="text-button" id="copy-manifesto" type="button">Copier le manifeste</button>
+            <span id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="method section-shell" id="methode" aria-labelledby="method-title">
+        <div class="section-heading">
+          <div><p class="section-number">03 / LA FABRIQUE</p><h2 id="method-title">La qualité est construite.<br /><em>Pas contrôlée à la fin.</em></h2></div>
+          <p>Notre chaîne de production applique les principes<br />du Toyota Production System à chaque incrément.</p>
+        </div>
+        <div class="principles">
+          <article><span>自</span><p class="principle__number">01</p><h3>Jidoka</h3><p>TypeScript strict, tests et build s’arrêtent au premier défaut. La ligne ne dissimule rien.</p><small>ARRÊT AU DÉFAUT</small></article>
+          <article><span>改</span><p class="principle__number">02</p><h3>Kaizen</h3><p>Chaque fonctionnalité arrive avec ses tests, sa revue et un petit commit explicable.</p><small>AMÉLIORATION CONTINUE</small></article>
+          <article><span>平</span><p class="principle__number">03</p><h3>Heijunka</h3><p>Le travail est découpé en unités régulières : domaine, interface, accessibilité, preuve.</p><small>FLUX RÉGULIER</small></article>
+          <article><span>防</span><p class="principle__number">04</p><h3>Poka-yoke</h3><p>Sources obligatoires, futurs étiquetés, DOM sûr et entrées bornées empêchent le défaut d’entrer.</p><small>ANTI-ERREUR</small></article>
+        </div>
+        <div class="quality-ribbon" aria-label="Indicateurs de fabrication">
+          <div><span class="quality-dot" aria-hidden="true"></span><strong>0</strong><small>dépendance en production</small></div>
+          <div><strong>33+</strong><small>tests de comportement</small></div>
+          <div><strong>95%</strong><small>seuil local de couverture</small></div>
+          <div><strong>AA</strong><small>cible WCAG 2.2</small></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <div><a class="brand" href="#accueil"><span class="brand__mark" aria-hidden="true">M</span><span>MÉMOIRE<span class="brand__year">/2046</span></span></a><p>Un musée pour regarder loin.<br />Une fabrique pour faire juste.</p></div>
+      <div><h2>Visiter</h2><a href="#collection">La collection</a><a href="#atelier">L’atelier des futurs</a><a href="#methode">Notre méthode</a></div>
+      <div><h2>Vérifier</h2><a href="https://github.com/25038-ux/memoria-2046" target="_blank" rel="noopener noreferrer">Code source public ↗</a><a href="https://github.com/Haingue/nuitdelinfo2026/issues/95" target="_blank" rel="noopener noreferrer">Inscription Toyota ↗</a><a href="./NOTICE.txt">Crédits & licences</a></div>
+      <div class="footer__note"><p>Nuit de l’Info 2026<br />Équipe Gemba</p><span>Fait avec rigueur,<br />curiosité et café.</span></div>
+    </footer>
+
+    <dialog class="exhibit-dialog" id="exhibit-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close icon-button" id="dialog-close" type="button" aria-label="Fermer le cartel">×</button>
+      <div data-dialog-content></div>
+    </dialog>
+    <noscript><p class="noscript">Activez JavaScript pour parcourir la collection interactive. Le contenu reste consultable dans le code source public.</p></noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+MÉMOIRE 2046 — Crédits
+
+Polices
+- Manrope, Mikhail Sharanda et contributeurs, SIL Open Font License 1.1.
+  https://github.com/sharanda/manrope
+- Instrument Serif, Instrument, SIL Open Font License 1.1.
+  https://github.com/Instrument/instrument-serif
+
+Photographies (Wikimedia Commons)
+- Premier iPhone : Carl Berkeley, CC BY-SA 2.0.
+  https://commons.wikimedia.org/wiki/File:IPhone_First_Generation_(cropped).jpg
+- 78e coup de Lee Sedol : Ralf Siemieniec, CC BY-SA 4.0.
+  https://commons.wikimedia.org/wiki/File:Lee-sedol-alphago-divine-move.jpg
+- M87* : Event Horizon Telescope, CC BY 3.0.
+  https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg
+- Webb First Deep Field : NASA, ESA, CSA, STScI, domaine public.
+  https://commons.wikimedia.org/wiki/File:Webb's_First_Deep_Field_(NIRCam_Compass_Image)_(2022-038-01G7JJTZJTA8BY731JS2S7P5SZ).png
+- Dimorphos : NASA / Johns Hopkins APL, domaine public.
+  https://commons.wikimedia.org/wiki/File:Dimorphos_from_DART_aprox._3_sec_before_impact.jpg
+
+Les images sont redimensionnées pour l’affichage. Les textes des cartels sont des résumés éditoriaux ; les sources primaires sont liées dans chaque cartel documenté. Les œuvres postérieures à 2026 sont des fictions spéculatives, pas des prédictions.
