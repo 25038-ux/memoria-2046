@@ -126,7 +126,7 @@ export const CATALOGUE: readonly Exhibit[] = [
     legacy: 'L’ingéniosité collective agrandit notre champ de vision sans agrandir notre prétention : chaque image ouvre davantage de questions.',
     source: { label: 'NASA — Webb’s First Deep Field', url: 'https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/' },
     image: {
-      src: './images/webb.png',
+      src: './images/webb.webp',
       alt: 'Milliers de galaxies colorées et d’étoiles lumineuses dans le premier champ profond de Webb.',
       credit: 'NASA, ESA, CSA, STScI, via Wikimedia Commons',
       license: 'Domaine public',
